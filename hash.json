@@ -1,11 +1,11 @@
 {
   "algorithm": "sha256",
-  "combined_sha256": "e2d327b018bafad73870883e4256090bb1ef78d5a065b9b2cb5d1172ff0f8484",
+  "combined_sha256": "367fd992064980df6a918d53a4761223f0275d3bfbc42595af2eba66a2d7bf71",
   "files": {
     "G79SensitiveWords.json": {
       "intercept_count": 164,
-      "sha256": "920907b455fabe9d93c0226368220e3fde0953ae6a776c6a2f280f4f566ae440",
-      "size": 1955476,
+      "sha256": "1521202b03ca6c44f6f49b4088375e59e6bd10351a0621d6a24dd190998f94b5",
+      "size": 1955501,
       "top_level_keys": [
         "regex",
         "settings"
@@ -13,8 +13,8 @@
     },
     "X19SensitiveWords.json": {
       "intercept_count": 132,
-      "sha256": "b2d13eb060147b70a44cafcb4fb74b35c81d8b320449072b41f3f6c1e25b08a3",
-      "size": 1910003,
+      "sha256": "77463b8b2777d62ca8538d5aefe21d760fdf60e224e1d2b5ac1ef37375b6f0a8",
+      "size": 1910028,
       "top_level_keys": [
         "regex",
         "settings"
